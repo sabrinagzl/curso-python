@@ -1,0 +1,1 @@
+print("la cerveza se llama" + "\n" + input("dime tu color favorito: ") + " " + input("dime tu animal favorito: "))
